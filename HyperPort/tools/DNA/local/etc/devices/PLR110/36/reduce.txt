@@ -1,0 +1,5 @@
+product/app/PhotoTable
+system/system/app/BasicDreams
+system/system/data-app/Youpin
+system_ext/priv-app/EmergencyInfo
+vendor/app/MiGameService
